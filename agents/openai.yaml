@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号文章采集"
+  short_description: "搜索并抓取微信公众号文章，遇到限制时自动停下并提醒人工处理"
+  default_prompt: "使用 $weixin-article-collector 搜索或抓取微信公众号文章，遇到验证码或限流时立即暂停并告诉我。"
